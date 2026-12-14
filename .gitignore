@@ -1,0 +1,37 @@
+# --- Secrets & config locale (JAMAIS committer) ---
+.env
+*.env
+.env.*
+!.env.example
+*.tfvars
+terraform.tfvars
+*.tfstate
+*.tfstate.*
+.terraform/
+*-key.json
+*credentials*.json
+~/.dbt/
+
+# --- Données brutes (hors Git ; voir docs/data-sources.md) ---
+data/raw/
+data/processed/
+*.xlsx
+*.xls
+!docs/**/*.xlsx
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# --- dbt ---
+transformation/dbt/target/
+transformation/dbt/dbt_packages/
+transformation/dbt/logs/
+
+# --- OS / éditeur ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
